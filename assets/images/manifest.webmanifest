@@ -1,0 +1,21 @@
+{
+  "name": "Zain Boutique — Digital Marketing Agency",
+  "short_name": "Zain Boutique",
+  "description": "Digital marketing agency serving businesses across Kerala, India with branding, social media, SEO, performance marketing, and customer retention.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8FAF8",
+  "theme_color": "#245C45",
+  "icons": [
+    {
+      "src": "assets/images/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "assets/images/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
